@@ -1,5 +1,3 @@
-## Definitions
-
 * **Syntax Parser**: a program that reads your code and determine what it does and if its grammar is valid (Javascript Engine)
 
 
