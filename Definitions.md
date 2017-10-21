@@ -10,13 +10,16 @@
 * **Execution Stack**: is the way the execution contexts are created and run, the Global Execution Context is on top of them. For each function there is a new *execution context* and *variable environment*
 
 
-* **Hoisting**: setup memory space for variables and functions. Variables setup (and set equal to undefined)
+* **Hoisting**: setup memory space for variables and functions. Variables setup (and set equal to *undefined*)
 
 
 * **Single Threaded**: one command at a time
 
 
 * **Synchronous**: one at a time
+
+
+* **Asynchronous**: more than one at a time
 
 
 * **Invocation**: running a function
@@ -26,6 +29,9 @@
 
 
 * **Outer Environment**: Each execution context has a reference to its outer environment, and it depends where it sits *lexically* and *physically*
+
+
+* **Scope**: where a variable is available in your code
 
 
 * **Scope Chain**: It's the order in which the Javascript engine looks for the outer environment reference, it depends on where each function sits lexically. It tells where to find a variable or object depending on it's outer environment, so it start looking for it all they way up until it finds it. Another way to look at it is asking *Who created me?*
